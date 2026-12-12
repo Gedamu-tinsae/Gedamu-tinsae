@@ -41,8 +41,8 @@
         </g>
 
         <g transform="translate(76, 0)">
-          <rect x="0" y="95" width="10" height="40" fill="#58a6ff" opacity="0.85">
-            <title>4AM: 7 commits</title>
+          <rect x="0" y="100.71428571428572" width="10" height="34.285714285714285" fill="#58a6ff" opacity="0.85">
+            <title>4AM: 6 commits</title>
           </rect>
           <text x="5" y="153" font-size="8" text-anchor="middle" fill="#8b949e">4AM</text>
         </g>
@@ -111,8 +111,8 @@
         </g>
 
         <g transform="translate(216, 0)">
-          <rect x="0" y="117.85714285714286" width="10" height="17.142857142857142" fill="#58a6ff" opacity="0.85">
-            <title>2PM: 3 commits</title>
+          <rect x="0" y="112.14285714285714" width="10" height="22.857142857142854" fill="#58a6ff" opacity="0.85">
+            <title>2PM: 4 commits</title>
           </rect>
           
         </g>
