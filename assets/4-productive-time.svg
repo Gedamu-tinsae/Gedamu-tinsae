@@ -48,15 +48,15 @@
         </g>
 
         <g transform="translate(90, 0)">
-          <rect x="0" y="67.3076923076923" width="10" height="67.6923076923077" fill="#58a6ff" opacity="0.85">
-            <title>5AM: 11 commits</title>
+          <rect x="0" y="61.153846153846146" width="10" height="73.84615384615385" fill="#58a6ff" opacity="0.85">
+            <title>5AM: 12 commits</title>
           </rect>
           
         </g>
 
         <g transform="translate(104, 0)">
-          <rect x="0" y="55" width="10" height="80" fill="#58a6ff" opacity="0.85">
-            <title>6AM: 13 commits</title>
+          <rect x="0" y="61.153846153846146" width="10" height="73.84615384615385" fill="#58a6ff" opacity="0.85">
+            <title>6AM: 12 commits</title>
           </rect>
           
         </g>
@@ -180,5 +180,5 @@
           
         </g>
     </g>
-    <text x="20" y="175" class="stat"><tspan x="20" dy="0">• 6AM — 13 commits</tspan><tspan x="20" dy="14">• 8PM — 13 commits</tspan><tspan x="20" dy="14">• 5AM — 11 commits</tspan></text>
+    <text x="20" y="175" class="stat"><tspan x="20" dy="0">• 8PM — 13 commits</tspan><tspan x="20" dy="14">• 5AM — 12 commits</tspan><tspan x="20" dy="14">• 6AM — 12 commits</tspan></text>
   </svg>
